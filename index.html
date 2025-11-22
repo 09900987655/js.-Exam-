@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <i class="fas fa-spinner fa-spin fa-5x"></i>
+    </div>
+
+    <!-- Side Navigation -->
+    <nav id="side-nav" class="side-nav">
+        <div class="nav-tab">
+            <ul class="nav-links">
+                <li><a href="./Search.html" data-view="search">Search</a></li>
+                <li><a href="./Categories.html" data-view="categories">Categories</a></li>
+                <li><a href="./Area.html" data-view="area">Area</a></li>
+                <li><a href="./Ingredients.html" data-view="ingredients">Ingredients</a></li>
+                <li><a href="./contact.html" data-view="contact">Contact Us</a></li>
+            </ul>
+            <div class="nav-footer">
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Website"><i class="fas fa-globe"></i></a>
+                </div>
+                <p class="copyright">Copyright © 2019 All Rights Reserved.</p>
+            </div>
+        </div>
+        <div class="nav-header">
+            <div class="logo-container">
+                <a href="./index.html">
+                    <img src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8e98df2c-119e-4fd8-a6b2-29a05c12ce0c-routeegy-github-io/assets/icons/logo-1.png"
+                        alt="Yummy Logo" class="logo">
+                </a>
+            </div>
+            <button id="hamburger-btn" class="hamburger-btn" aria-label="Toggle menu">
+                <i class="fas fa-align-justify"></i>
+            </button>
+            <div class="nav-bottom-icons">
+                <a href="#" aria-label="Globe"><i class="fas fa-globe"></i></a>
+                <a href="#" aria-label="Share"><i class="fas fa-share-alt"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Overlay -->
+    <div id="nav-overlay" class="nav-overlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Search Container -->
+        <section id="search-container" class="search-container hidden">
+            <div class="container">
+                <!-- Search Input -->
+                <div id="search-view" class="view-content hidden">
+                    <!-- Search input moved to Search.html; this view kept for SPA navigation only -->
+                </div>
+
+                <!-- Categories Grid -->
+                <div id="categories-view" class="view-content hidden">
+                    <div class="filter-grid" id="categories-grid"></div>
+                </div>
+
+                <!-- Area Grid -->
+                <div id="area-view" class="view-content hidden">
+                    <div class="filter-grid" id="area-grid"></div>
+                </div>
+
+                <!-- Ingredients Grid -->
+                <div id="ingredients-view" class="view-content hidden">
+                    <div class="filter-grid" id="ingredients-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact-section" class="contact-section hidden">
+            <div class="container contact-container">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone"><i class="fas fa-phone"></i> Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age"><i class="fas fa-calendar"></i> Age</label>
+                        <input type="number" id="age" name="age" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-message"></i> Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Meals Grid -->
+        <section id="meals-section" class="meals-section">
+            <div class="container">
+                <div id="meals-grid" class="meals-grid"></div>
+            </div>
+        </section>
+
+        <!-- Inner Loading -->
+        <div id="inner-loading" class="inner-loading hidden">
+            <i class="fas fa-spinner fa-spin fa-3x"></i>
+        </div>
+    </main>
+
+    <!-- meal detail popup removed in favor of dedicated detail page -->
+
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
